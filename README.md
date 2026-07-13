@@ -26,5 +26,4 @@ Restaurant-Website/
 `-- js/
     `-- main.js
 ```
-
-Open `index.html` in a browser to preview the website. The reservation form is a front-end demonstration and should be connected to a booking service or backend before production use.
+to view the website click this link https://ahmadazman0401-coder.github.io/RestaurantMohMekeyWebsite
